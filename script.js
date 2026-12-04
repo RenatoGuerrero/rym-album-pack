@@ -1,4 +1,4 @@
-let album=[];
+let albums=[];
 
 fetch("albums.json")
 .then(response=>response.json())
